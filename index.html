@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Birman | Preparación Sólida en Matemáticas para Secundaria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Lexend:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        birman: {
+                            navy: '#081B38',
+                            blue: '#0F4C81',
+                            lightblue: '#1E62C4',
+                            red: '#D32F2F',
+                            brightred: '#E50914',
+                            gold: '#FFB800',
+                            goldhover: '#E5A600',
+                            slate: '#F8FAFC',
+                            cardbg: '#FFFFFF'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Lexend', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 20px 40px -15px rgba(8, 27, 56, 0.08)',
+                        'glow-blue': '0 0 25px rgba(15, 76, 129, 0.25)',
+                        'glow-gold': '0 0 20px rgba(255, 184, 0, 0.3)'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .bg-pattern-grid {
+            background-color: #081B38;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1.5px, transparent 1.5px);
+            background-size: 28px 28px;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .pulse-whatsapp {
+            animation: pulse-ring 2.2s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6); }
+            70% { box-shadow: 0 0 0 16px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .gradient-text-gold {
+            background: linear-gradient(135deg, #FFE89C 0%, #FFB800 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-birman-red selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-birman-navy via-birman-blue to-birman-navy text-white py-2.5 px-4 text-xs sm:text-sm font-semibold tracking-wide border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+            <div class="flex items-center gap-2">
+                <span class="bg-birman-brightred text-white text-[11px] px-2.5 py-0.5 rounded-full font-extrabold uppercase tracking-wider animate-pulse shadow-sm">
+                    ¡Inicio 10 de Agosto!
+                </span>
+                <span class="text-slate-200 font-medium">Ciclo Escolar 2026 • 1ro a 5to de Secundaria</span>
+            </div>
+            <div class="hidden md:flex items-center gap-6 text-xs text-slate-300">
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-emerald-400"></i> Modalidad 100% Virtual</span>
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-clock text-birman-gold"></i> 3 Turnos Disponibles</span>
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-emerald-400"></i> Vacantes Limitadas</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="relative">
+                        <div class="w-12 h-12 rounded-2xl bg-birman-navy text-white flex items-center justify-center font-black text-2xl shadow-md group-hover:scale-105 transition-transform duration-300 border border-birman-blue">
+                            B
+                        </div>
+                        <div class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-birman-gold text-birman-navy text-[10px] flex items-center justify-center font-black shadow">
+                            ★
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="text-2xl font-extrabold tracking-tight text-birman-navy font-heading">Birman</span>
+                            <span class="text-xs bg-birman-red/10 text-birman-red font-bold px-1.5 py-0.5 rounded uppercase">Academia</span>
+                        </div>
+                        <span class="text-[11px] font-bold text-slate-400 block tracking-widest uppercase -mt-0.5">Preparación Sólida</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden lg:flex items-center gap-8 font-semibold text-slate-600 text-sm">
+                    <a href="#beneficios" class="hover:text-birman-blue transition-colors">Propuesta Educativa</a>
+                    <a href="#horarios" class="hover:text-birman-blue transition-colors">Horarios por Grado</a>
+                    <a href="#turnos" class="hover:text-birman-blue transition-colors">Turnos</a>
+                    <a href="#metodologia" class="hover:text-birman-blue transition-colors">Metodología</a>
+                    <a href="#inversion" class="hover:text-birman-blue transition-colors">Costo de Inversión</a>
+                    <a href="#faq" class="hover:text-birman-blue transition-colors">Preguntas</a>
+                </nav>
+
+                <!-- CTA Contact Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://wa.me/51977742141?text=Hola%20Academia%20Birman,%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20Ciclo%20Escolar%202026" 
+                       target="_blank" 
+                       class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all hover:scale-[1.02]">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>977 742 141</span>
+                    </a>
+                    <a href="#pre-matricula" 
+                       class="inline-flex items-center gap-2 bg-birman-navy hover:bg-birman-blue text-white text-xs font-bold px-5 py-2.5 rounded-xl shadow-md transition-all hover:scale-[1.02]">
+                        <i class="fa-solid fa-file-pen text-birman-gold"></i>
+                        <span>Pre-Matricularme</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-800 hover:text-birman-blue p-2 focus:outline-none" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 pt-3 pb-8 space-y-4 shadow-xl">
+            <a href="#beneficios" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-semibold border-b border-slate-100">Propuesta Educativa</a>
+            <a href="#horarios" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-semibold border-b border-slate-100">Horarios por Grado</a>
+            <a href="#turnos" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-semibold border-b border-slate-100">Turnos Disponibles</a>
+            <a href="#metodologia" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-semibold border-b border-slate-100">Metodología Birman</a>
+            <a href="#inversion" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-semibold border-b border-slate-100">Inversión y Costos</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-semibold">Preguntas Frecuentes</a>
+            
+            <div class="pt-4 flex flex-col gap-2.5">
+                <a href="https://wa.me/51977742141?text=Hola,%20deseo%20informaci%C3%B3n" target="_blank" class="w-full text-center bg-emerald-600 text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Línea Directa: 977 742 141
+                </a>
+                <a href="https://wa.me/51945128877?text=Hola,%20deseo%20informaci%C3%B3n" target="_blank" class="w-full text-center bg-birman-navy text-white font-bold py-3 rounded-xl flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Línea Directa: 945 128 877
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-pattern-grid text-white relative overflow-hidden py-16 lg:py-24 border-b border-slate-800">
+        <!-- Ambient Light Gradients -->
+        <div class="absolute -top-32 -right-32 w-[500px] h-[500px] rounded-full bg-birman-lightblue/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-birman-red/15 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Hero Left Column -->
+                <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+                    
+                    <div class="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/15 text-birman-gold font-bold text-xs sm:text-sm shadow-inner">
+                        <i class="fa-solid fa-graduation-cap text-base"></i>
+                        <span>CICLO ESCOLAR 2026 • INICIO 10 DE AGOSTO</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight font-heading leading-[1.15]">
+                        Asegura la <span class="gradient-text-gold">Base Sólida</span> en Matemáticas que tu Hijo Necesita
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl font-normal leading-relaxed mx-auto lg:mx-0">
+                        Programa de reforzamiento escolar de alto rendimiento para alumnos de <strong class="text-white font-semibold">1º a 5º de Secundaria</strong>. <span class="text-amber-300 font-medium">Modalidad 100% Virtual</span> diseñada para elevar calificaciones y dominar cada tema con confianza.
+                    </p>
+
+                    <!-- Key Stats Grid -->
+                    <div class="grid grid-cols-3 gap-4 pt-2 max-w-lg mx-auto lg:mx-0">
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading">8</span>
+                            <span class="text-[11px] sm:text-xs text-slate-300 font-medium uppercase tracking-wider">Meses Totales</span>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading">2 hrs</span>
+                            <span class="text-[11px] sm:text-xs text-slate-300 font-medium uppercase tracking-wider">Diarias (Lun-Vie)</span>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-3.5 text-center">
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-amber-400 font-heading">S/ 200</span>
+                            <span class="text-[11px] sm:text-xs text-slate-300 font-medium uppercase tracking-wider">Inversión Mensual</span>
+                        </div>
+                    </div>
+
+                    <!-- Call To Action Group -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                        <a href="https://wa.me/51977742141?text=Hola%20Academia%20Birman,%20deseo%20inscribir%20a%20mi%20hijo%20en%20el%20Ciclo%20Escolar%202026" 
+                           target="_blank"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-base px-8 py-4 rounded-2xl shadow-xl transition-all duration-200 hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Inscribir por WhatsApp</span>
+                        </a>
+                        <a href="#horarios" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-bold text-base px-6 py-4 rounded-2xl transition-all">
+                            <i class="fa-regular fa-calendar-days text-amber-300"></i>
+                            <span>Ver Horarios por Grado</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust indicators -->
+                    <div class="pt-2 flex items-center justify-center lg:justify-start gap-6 text-xs text-slate-300 font-medium">
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-double text-emerald-400"></i> 24 Temas por Curso</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-double text-emerald-400"></i> Docentes Especialistas</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-check-double text-emerald-400"></i> 3 Turnos Flexibles</span>
+                    </div>
+
+                </div>
+
+                <!-- Hero Right Card Highlight -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Glow Frame Effect -->
+                        <div class="absolute -inset-1.5 bg-gradient-to-r from-birman-brightred via-amber-500 to-birman-lightblue rounded-3xl blur-md opacity-80"></div>
+                        
+                        <div class="relative bg-white text-slate-900 rounded-3xl p-7 shadow-2xl space-y-6">
+                            
+                            <!-- Mascot Badge Header -->
+                            <div class="text-center pb-5 border-b border-slate-100">
+                                <div class="relative w-20 h-20 mx-auto mb-3">
+                                    <div class="w-full h-full rounded-2xl bg-birman-navy text-white flex items-center justify-center font-black text-4xl shadow-lg border-2 border-birman-gold">
+                                        B
+                                    </div>
+                                    <span class="absolute -top-2 -right-2 bg-birman-brightred text-white text-[10px] font-extrabold px-2 py-0.5 rounded-full shadow">
+                                        OFICIAL
+                                    </span>
+                                </div>
+                                <h3 class="text-2xl font-black text-slate-900 font-heading">Academia Birman</h3>
+                                <p class="text-xs text-slate-500 font-semibold mt-1">¡Llega un paso adelante al nuevo año escolar!</p>
+                            </div>
+
+                            <!-- Summary Fact Card -->
+                            <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 space-y-3">
+                                <div class="flex items-center justify-between text-xs">
+                                    <span class="font-bold text-slate-500 uppercase">Inicio de Clases:</span>
+                                    <span class="font-black text-birman-brightred bg-red-100 px-2.5 py-1 rounded-md">10 DE AGOSTO</span>
+                                </div>
+                                <div class="flex items-center justify-between text-xs">
+                                    <span class="font-bold text-slate-500 uppercase">Duración Programa:</span>
+                                    <span class="font-bold text-slate-800">8 Meses Continua</span>
+                                </div>
+                                <div class="flex items-center justify-between text-xs">
+                                    <span class="font-bold text-slate-500 uppercase">Frecuencia:</span>
+                                    <span class="font-bold text-slate-800">Lunes a Viernes (2 hrs/día)</span>
+                                </div>
+                                <div class="flex items-center justify-between text-xs pt-2 border-t border-slate-200/60">
+                                    <span class="font-bold text-slate-600 uppercase">Pensión Mensual:</span>
+                                    <span class="text-2xl font-black text-emerald-600 font-heading">S/ 200</span>
+                                </div>
+                            </div>
+
+                            <!-- Direct WhatsApp CTA Buttons -->
+                            <div class="space-y-2">
+                                <p class="text-[11px] text-center text-slate-400 font-bold uppercase tracking-wider">Atención de Matrículas e Informes:</p>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <a href="https://wa.me/51977742141?text=Hola,%20deseo%20vacantes%20para%20Birman" 
+                                       target="_blank" 
+                                       class="flex items-center justify-center gap-1.5 bg-emerald-50 hover:bg-emerald-600 hover:text-white border border-emerald-200 text-emerald-700 font-bold py-3 px-2 rounded-xl text-xs transition-colors text-center shadow-sm">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                                        <span>977 742 141</span>
+                                    </a>
+                                    <a href="https://wa.me/51945128877?text=Hola,%20deseo%20vacantes%20para%20Birman" 
+                                       target="_blank" 
+                                       class="flex items-center justify-center gap-1.5 bg-emerald-50 hover:bg-emerald-600 hover:text-white border border-emerald-200 text-emerald-700 font-bold py-3 px-2 rounded-xl text-xs transition-colors text-center shadow-sm">
+                                        <i class="fa-brands fa-whatsapp text-sm"></i>
+                                        <span>945 128 877</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios / Propuesta de Valor -->
+    <section id="beneficios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-birman-brightred font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1.5 rounded-full border border-red-100">
+                    ¿Por Qué Elegir Academia Birman?
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">
+                    La Metodología que Transforma el Aprendizaje de las Matemáticas
+                </h2>
+                <p class="text-slate-600 text-base">
+                    Diseñado por educadores especializados para brindar a los estudiantes de secundaria el dominio conceptual y la resolución rápida de problemas.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Benefit 1 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-birman-blue/40 transition-all duration-300 shadow-sm hover:shadow-premium group">
+                    <div class="w-14 h-14 rounded-2xl bg-birman-blue/10 text-birman-blue flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-birman-blue group-hover:text-white transition-all">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2 font-heading">Preparación Sólida Escolar</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Reforzamiento enfocado en los 5 cursos fundamentales: Álgebra, Geometría, Trigonometría, Aritmética y Razonamiento Matemático.
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-birman-blue/40 transition-all duration-300 shadow-sm hover:shadow-premium group">
+                    <div class="w-14 h-14 rounded-2xl bg-birman-brightred/10 text-birman-brightred flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-birman-brightred group-hover:text-white transition-all">
+                        <i class="fa-solid fa-laptop text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2 font-heading">Modalidad 100% Virtual</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Clases dinámicas e interactivas desde la tranquilidad del hogar, ahorrando tiempo de traslado y garantizando aprendizaje seguro.
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-birman-blue/40 transition-all duration-300 shadow-sm hover:shadow-premium group">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2 font-heading">Docentes Expertos</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Profesorado con amplia pedagogía y paciencia para enseñar técnicas sencillas en la resolución de problemas matemáticos complejos.
+                    </p>
+                </div>
+
+                <!-- Benefit 4 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-birman-blue/40 transition-all duration-300 shadow-sm hover:shadow-premium group">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-book-bookmark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2 font-heading">24 Temas por Curso</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Temario estructurado de manera progresiva semana a semana, asegurando cobertura total del currículo oficial y nivel avanzado.
+                    </p>
+                </div>
+
+                <!-- Benefit 5 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-birman-blue/40 transition-all duration-300 shadow-sm hover:shadow-premium group">
+                    <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 text-indigo-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+                        <i class="fa-solid fa-list-check"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2 font-heading">10 Problemas + Práctico</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Cada clase cuenta con 10 ejercicios modelo explicados paso a paso por el profesor, seguidos de un bloque práctico para consolidar lo aprendido.
+                    </p>
+                </div>
+
+                <!-- Benefit 6 -->
+                <div class="bg-slate-50 hover:bg-white p-8 rounded-3xl border border-slate-200/80 hover:border-birman-blue/40 transition-all duration-300 shadow-sm hover:shadow-premium group">
+                    <div class="w-14 h-14 rounded-2xl bg-sky-500/10 text-sky-600 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 group-hover:bg-sky-500 group-hover:text-white transition-all">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2 font-heading">3 Turnos Disponibles</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Flexibilidad total de horarios por la tarde y noche para adaptarse a la jornada escolar y actividades de cada estudiante.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Horarios por Grado (Interactive Schedule Grid) -->
+    <section id="horarios" class="py-20 bg-slate-100/80 border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="text-birman-blue font-extrabold text-xs uppercase tracking-widest bg-blue-50 px-3.5 py-1.5 rounded-full border border-blue-100">
+                    Cronograma Oficial
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">
+                    Horarios Semanales por Grado
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Haz clic en el grado académico correspondiente para consultar las asignaturas distribuidas de Lunes a Viernes.
+                </p>
+            </div>
+
+            <!-- Grade Tabs Selector -->
+            <div class="flex flex-wrap items-center justify-center gap-2 mb-8 max-w-3xl mx-auto">
+                <button onclick="switchGrade('1ro')" id="tab-1ro" class="grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-sm bg-white text-slate-700 hover:bg-slate-200 border border-slate-200">
+                    1º Secundaria
+                </button>
+                <button onclick="switchGrade('2do')" id="tab-2do" class="grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-sm bg-white text-slate-700 hover:bg-slate-200 border border-slate-200">
+                    2º Secundaria
+                </button>
+                <button onclick="switchGrade('3ro')" id="tab-3ro" class="grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-sm bg-white text-slate-700 hover:bg-slate-200 border border-slate-200">
+                    3º Secundaria
+                </button>
+                <button onclick="switchGrade('4to')" id="tab-4to" class="grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-md bg-birman-navy text-white border border-birman-navy">
+                    4º Secundaria
+                </button>
+                <button onclick="switchGrade('5to')" id="tab-5to" class="grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-sm bg-white text-slate-700 hover:bg-slate-200 border border-slate-200">
+                    5º Secundaria
+                </button>
+            </div>
+
+            <!-- Schedule Card Container -->
+            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-200 max-w-5xl mx-auto relative overflow-hidden">
+                <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between pb-6 border-b border-slate-100 gap-4">
+                    <div class="flex items-center gap-4">
+                        <div id="grade-badge" class="w-14 h-14 rounded-2xl bg-birman-brightred text-white flex items-center justify-center font-black text-2xl shadow-md font-heading">
+                            4º
+                        </div>
+                        <div>
+                            <h3 id="schedule-title" class="text-xl sm:text-2xl font-extrabold text-slate-900 font-heading">
+                                Horario Semanal 4to de Secundaria
+                            </h3>
+                            <p class="text-xs text-slate-500 font-semibold">Ciclo Escolar 2026 • Clases Diarias de Lunes a Viernes</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1.5 rounded-full border border-emerald-200 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            Modalidad Virtual en Vivo
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Schedule Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-5 gap-3.5 my-6" id="schedule-grid">
+                    <!-- Javascript populates days here -->
+                </div>
+
+                <div class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-circle-info text-birman-blue text-base"></i>
+                        <span>El horario aplica para el Turno A, B o C según la preferencia elegida.</span>
+                    </div>
+                    <a id="schedule-whatsapp-btn" href="https://wa.me/51977742141?text=Hola,%20deseo%20consultar%20vacantes%20para%204to%20de%20Secundaria" 
+                       target="_blank" 
+                       class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2.5 rounded-xl transition-all shadow">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Consultar Vacantes para este Grado</span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Turnos Disponibles Section -->
+    <section id="turnos" class="py-20 bg-gradient-to-br from-birman-navy via-slate-900 to-birman-navy text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                <span class="text-amber-300 font-extrabold text-xs uppercase tracking-widest bg-white/10 px-3.5 py-1.5 rounded-full border border-white/20">
+                    Comodidad y Flexibilidad
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white font-heading">
+                    Tenemos 3 Horarios que Gustes
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Disponibles para todos los grados de 1ro a 5to de secundaria. Puedes elegir el que mejor coincida con la rutina diaria de tu hijo.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                
+                <!-- Turno A -->
+                <div class="glass-panel rounded-3xl p-7 hover:border-amber-400 transition-all text-center flex flex-col justify-between space-y-5">
+                    <div>
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-birman-brightred text-white flex items-center justify-center font-black text-3xl shadow-lg mb-4 font-heading">
+                            A
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-1 font-heading">Turno A</h3>
+                        <p class="text-xs text-amber-300 font-bold uppercase tracking-wider mb-4">Tarde Temprano</p>
+                        <div class="bg-white/10 py-3.5 px-4 rounded-2xl font-mono text-2xl font-extrabold text-white border border-white/10">
+                            16:00 - 18:00
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Excelente para estudiantes que desean aprovechar el tiempo libre inmediatamente al salir del colegio.
+                    </p>
+                </div>
+
+                <!-- Turno B (Featured) -->
+                <div class="glass-panel rounded-3xl p-7 border-2 border-amber-400 shadow-glow-gold relative text-center flex flex-col justify-between space-y-5 transform md:-translate-y-2">
+                    <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-amber-400 text-birman-navy font-black text-[10px] uppercase px-4 py-1 rounded-full shadow-md tracking-wider">
+                        ★ MÁS SOLICITADO ★
+                    </span>
+                    <div>
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-birman-blue text-white flex items-center justify-center font-black text-3xl shadow-lg mb-4 border border-white/20 font-heading">
+                            B
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-1 font-heading">Turno B</h3>
+                        <p class="text-xs text-amber-300 font-bold uppercase tracking-wider mb-4">Tarde / Noche</p>
+                        <div class="bg-amber-400/20 py-3.5 px-4 rounded-2xl font-mono text-2xl font-extrabold text-amber-300 border border-amber-400/30">
+                            18:15 - 20:15
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-200 leading-relaxed">
+                        Horario equilibrado que permite al alumno descansar, almorzar con tranquilidad y hacer sus tareas previas.
+                    </p>
+                </div>
+
+                <!-- Turno C -->
+                <div class="glass-panel rounded-3xl p-7 hover:border-amber-400 transition-all text-center flex flex-col justify-between space-y-5">
+                    <div>
+                        <div class="w-16 h-16 mx-auto rounded-2xl bg-birman-brightred text-white flex items-center justify-center font-black text-3xl shadow-lg mb-4 font-heading">
+                            C
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-1 font-heading">Turno C</h3>
+                        <p class="text-xs text-amber-300 font-bold uppercase tracking-wider mb-4">Noche</p>
+                        <div class="bg-white/10 py-3.5 px-4 rounded-2xl font-mono text-2xl font-extrabold text-white border border-white/10">
+                            20:30 - 22:30
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Ideal para alumnos con talleres deportivos o actividades extracurriculares durante la tarde.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodología de Aprendizaje 4 Pasos -->
+    <section id="metodologia" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-birman-brightred font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1.5 rounded-full border border-red-100">
+                    Estrategia Pedagógica
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">
+                    Metodología de Enseñanza Estructurada
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Nuestro sistema garantiza un progreso medible clase a clase mediante un método comprobado de 4 etapas.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 relative space-y-3">
+                    <span class="text-4xl font-black text-birman-blue/20 font-heading block">01</span>
+                    <h3 class="font-bold text-slate-900 text-lg">Fundamento Teórico</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Explicación concisa y visual de las reglas, fórmulas y conceptos fundamentales de la lección del día.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 relative space-y-3">
+                    <span class="text-4xl font-black text-birman-blue/20 font-heading block">02</span>
+                    <h3 class="font-bold text-slate-900 text-lg">10 Ejercicios Modelo</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Resolución paso a paso en vivo de 10 problemas tipo examen por parte del docente calificado.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 relative space-y-3">
+                    <span class="text-4xl font-black text-birman-blue/20 font-heading block">03</span>
+                    <h3 class="font-bold text-slate-900 text-lg">Taller Práctico</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Los alumnos aplican lo enseñado en un bloque de ejercicios supervisados para despejar dudas en directo.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 relative space-y-3">
+                    <span class="text-4xl font-black text-birman-blue/20 font-heading block">04</span>
+                    <h3 class="font-bold text-slate-900 text-lg">Evaluación Semanal</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        Comprobación del nivel alcanzado en los 5 cursos para garantizar la retención a largo plazo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Costo e Inversión + Interactive Pre-Matrícula Wizard -->
+    <section id="inversion" class="py-20 bg-slate-100/70 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
+                
+                <!-- Left Inversión Details -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-birman-brightred font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1.5 rounded-full border border-red-100">
+                        Inversión Transparente
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading leading-tight">
+                        Pensión Mensual Accesible Sin Cobros Ocultos
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Garantiza la mejor nivelación en matemáticas con una única tarifa fija mensual que cubre de forma integral las 2 horas diarias de clases de Lunes a Viernes.
+                    </p>
+
+                    <div class="space-y-3.5 pt-2">
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold flex-shrink-0">
+                                ✓
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">2 Horas Diarias de Lunes a Viernes</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold flex-shrink-0">
+                                ✓
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">Modalidad 100% Virtual e Interactiva</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold flex-shrink-0">
+                                ✓
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">24 Temas Desarrollados por Curso</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold flex-shrink-0">
+                                ✓
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">10 Problemas Resueltos + Práctico diario</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold flex-shrink-0">
+                                ✓
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">Docentes Especializados en Nivel Secundaria</span>
+                        </div>
+                    </div>
+
+                    <!-- Payment Partners Badges -->
+                    <div class="pt-4 border-t border-slate-200">
+                        <p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Medios de Pago Aceptados:</p>
+                        <div class="flex flex-wrap items-center gap-3">
+                            <span class="bg-purple-100 text-purple-800 text-xs font-extrabold px-3 py-1.5 rounded-lg border border-purple-200">Yape</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-xs font-extrabold px-3 py-1.5 rounded-lg border border-cyan-200">Plin</span>
+                            <span class="bg-blue-100 text-blue-800 text-xs font-extrabold px-3 py-1.5 rounded-lg border border-blue-200">BCP</span>
+                            <span class="bg-sky-100 text-sky-800 text-xs font-extrabold px-3 py-1.5 rounded-lg border border-sky-200">BBVA</span>
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-extrabold px-3 py-1.5 rounded-lg border border-emerald-200">Interbank</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Price & Interactive Wizard Card -->
+                <div class="lg:col-span-6" id="pre-matricula">
+                    <div class="bg-gradient-to-br from-birman-navy via-slate-900 to-birman-navy text-white rounded-3xl p-8 shadow-2xl relative border border-slate-800 space-y-6">
+                        
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="bg-birman-brightred text-white text-[11px] font-black uppercase px-3 py-1 rounded-full tracking-wider">
+                                    CICLO ESCOLAR 2026
+                                </span>
+                                <h3 class="text-2xl font-bold text-white font-heading mt-2">Costo Mensual</h3>
+                            </div>
+                            <div class="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center text-amber-400 text-2xl border border-white/10">
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+                        </div>
+
+                        <!-- Big Price Display -->
+                        <div class="py-3 border-y border-white/10 flex items-baseline gap-2">
+                            <span class="text-5xl sm:text-6xl font-black text-amber-400 font-heading">S/ 200</span>
+                            <span class="text-slate-300 font-medium text-lg">/ mes</span>
+                        </div>
+
+                        <!-- Interactive Wizard Form -->
+                        <div class="space-y-4 bg-white/5 p-5 rounded-2xl border border-white/10">
+                            <p class="text-xs font-bold text-amber-300 uppercase tracking-wider flex items-center gap-1.5">
+                                <i class="fa-solid fa-pen-to-square"></i> Generador de Pre-Matrícula Inmediata:
+                            </p>
+                            
+                            <div>
+                                <label class="block text-xs text-slate-300 font-semibold mb-1">Nombre del Estudiante:</label>
+                                <input type="text" id="student-name" placeholder="Ej: Juan Pérez" class="w-full bg-slate-800/90 border border-slate-700 text-white rounded-xl py-2.5 px-3.5 text-sm focus:outline-none focus:ring-2 focus:ring-birman-gold placeholder:text-slate-500">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-xs text-slate-300 font-semibold mb-1">Grado de Secundaria:</label>
+                                    <select id="pricing-grade-select" class="w-full bg-slate-800/90 border border-slate-700 text-white rounded-xl py-2.5 px-3 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-birman-gold">
+                                        <option value="1ro de Secundaria">1º de Secundaria</option>
+                                        <option value="2do de Secundaria">2º de Secundaria</option>
+                                        <option value="3ro de Secundaria">3º de Secundaria</option>
+                                        <option value="4to de Secundaria" selected>4º de Secundaria</option>
+                                        <option value="5to de Secundaria">5º de Secundaria</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs text-slate-300 font-semibold mb-1">Turno Deseado:</label>
+                                    <select id="pricing-turno-select" class="w-full bg-slate-800/90 border border-slate-700 text-white rounded-xl py-2.5 px-3 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-birman-gold">
+                                        <option value="Turno A (16:00 - 18:00)">Turno A (16:00 - 18:00)</option>
+                                        <option value="Turno B (18:15 - 20:15)" selected>Turno B (18:15 - 20:15)</option>
+                                        <option value="Turno C (20:30 - 22:30)">Turno C (20:30 - 22:30)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Buttons -->
+                        <div class="space-y-2.5">
+                            <button onclick="sendEnrollment('977742141')" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold py-3.5 px-6 rounded-2xl text-sm transition-all flex items-center justify-center gap-2 shadow-lg hover:scale-[1.01]">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Enviar Matrícula por WhatsApp (977 742 141)</span>
+                            </button>
+                            <button onclick="sendEnrollment('945128877')" class="w-full bg-white/10 hover:bg-white/20 text-white font-bold py-3 px-6 rounded-2xl text-xs transition-all flex items-center justify-center gap-2 border border-white/20">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Enviar por Línea Secundaria (945 128 877)</span>
+                            </button>
+                        </div>
+
+                        <p class="text-center text-[11px] text-slate-400">
+                            <i class="fa-solid fa-lock text-emerald-400 mr-1"></i> Tus datos son procesados de forma confidencial.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Cursos que Enseña Birman -->
+    <section id="cursos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-birman-blue font-extrabold text-xs uppercase tracking-widest bg-blue-50 px-3.5 py-1.5 rounded-full border border-blue-100">
+                    Especialización Matemática
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">
+                    Los 5 Pilares Fundamentales de Matemática
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Cada alumno cursa las 5 asignaturas vitales para obtener los mejores promedios en el colegio.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+                
+                <!-- Course 1 -->
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/80 text-center space-y-3 hover:border-birman-blue transition-all duration-300">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-blue-100 text-birman-blue flex items-center justify-center text-2xl font-black">
+                        <i class="fa-solid fa-square-root-variable"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-lg font-heading">Álgebra</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Polinomios, ecuaciones, funciones y álgebra superior paso a paso.</p>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/80 text-center space-y-3 hover:border-birman-red transition-all duration-300">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-red-100 text-birman-red flex items-center justify-center text-2xl font-black">
+                        <i class="fa-solid fa-draw-polygon"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-lg font-heading">Geometría</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Triángulos, geometría plana, del espacio y propiedades congruentes.</p>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/80 text-center space-y-3 hover:border-amber-500 transition-all duration-300">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl font-black">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-lg font-heading">Trigonometría</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Razones trigonométricas, identidades y resolución de ángulos.</p>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/80 text-center space-y-3 hover:border-emerald-600 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl font-black mx-auto">
+                        <i class="fa-solid fa-arrow-up-1-9"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-lg font-heading">Aritmética</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Operaciones, proporciones, porcentajes, promedios y conjuntos.</p>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="bg-slate-50 p-6 rounded-3xl border border-slate-200/80 text-center space-y-3 hover:border-purple-600 transition-all duration-300 sm:col-span-2 lg:col-span-1">
+                    <div class="w-14 h-14 mx-auto rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-2xl font-black">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-lg font-heading">R.M.</h3>
+                    <p class="text-xs text-slate-500 leading-relaxed">Razonamiento Matemático, lógica, agilidad inductiva y deductiva.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios de Padres de Familia -->
+    <section class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-birman-brightred font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1.5 rounded-full border border-red-100">
+                    Testimonios
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">
+                    Lo que Opinan los Padres de Familia
+                </h2>
+                <p class="text-slate-600 text-sm">
+                    La tranquilidad de los padres es nuestro mejor respaldo académico.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200 shadow-sm space-y-4">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed italic">
+                        "Mi hijo estaba sufriendo con Álgebra y Trigonometría en 3ro de secundaria. Gracias a la paciencia de los profesores de Birman logró subir sus notas notablemente."
+                    </p>
+                    <div class="pt-2 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-birman-blue text-white flex items-center justify-center font-bold text-sm">
+                            MP
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-900">María del Pilar R.</h4>
+                            <span class="text-[10px] text-slate-400 font-medium">Madre de alumno de 3er año</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200 shadow-sm space-y-4">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed italic">
+                        "La modalidad virtual nos facilitó muchísimo la rutina diaria. El turno de la tarde es puntual y el material de 10 ejercicios resueltos por clase es excelente."
+                    </p>
+                    <div class="pt-2 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-birman-navy text-white flex items-center justify-center font-bold text-sm">
+                            CA
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-900">Carlos Alberto G.</h4>
+                            <span class="text-[10px] text-slate-400 font-medium">Padre de alumno de 5to año</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200 shadow-sm space-y-4">
+                    <div class="flex items-center gap-1 text-amber-400 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed italic">
+                        "Excelente relación calidad-precio. S/ 200 al mes por 2 horas diarias de lunes a viernes con profesores dedicados vale completamente la pena."
+                    </p>
+                    <div class="pt-2 border-t border-slate-100 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-sm">
+                            LR
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold text-slate-900">Lucía Ramírez M.</h4>
+                            <span class="text-[10px] text-slate-400 font-medium">Madre de alumna de 1er año</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Preguntas Frecuentes FAQ -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="text-center space-y-3">
+                <span class="text-birman-brightred font-extrabold text-xs uppercase tracking-widest bg-red-50 px-3.5 py-1.5 rounded-full border border-red-100">
+                    Resolvamos tus Dudas
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 font-heading">
+                    Preguntas Frecuentes de Padres
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <details class="group bg-slate-50 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden border border-slate-200">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>¿Cuándo inician las clases y cuántos meses abarca el programa?</span>
+                        <span class="transition duration-300 group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-birman-blue"></i>
+                        </span>
+                    </summary>
+                    <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+                        El <strong>Ciclo Escolar 2026 inicia el 10 de Agosto</strong> y comprende un período total de <strong>8 meses continuos</strong> de preparación y reforzamiento escolar intensivo.
+                    </p>
+                </details>
+
+                <!-- FAQ Item 2 -->
+                <details class="group bg-slate-50 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden border border-slate-200">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>¿Cómo funcionan las clases en modalidad virtual?</span>
+                        <span class="transition duration-300 group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-birman-blue"></i>
+                        </span>
+                    </summary>
+                    <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+                        Las clases son 100% en vivo. Los estudiantes ingresan desde su computadora, laptop o tablet. En cada sesión de 2 horas se resuelven 10 ejercicios modelo más un bloque de práctica guidada con el docente.
+                    </p>
+                </details>
+
+                <!-- FAQ Item 3 -->
+                <details class="group bg-slate-50 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden border border-slate-200">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>¿Se puede elegir el turno de preferencia?</span>
+                        <span class="transition duration-300 group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-birman-blue"></i>
+                        </span>
+                    </summary>
+                    <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+                        Sí, disponemos de 3 turnos: <strong>Turno A (16:00 - 18:00)</strong>, <strong>Turno B (18:15 - 20:15)</strong> y <strong>Turno C (20:30 - 22:30)</strong>. Al matricularte seleccionas la opción que mejor convenga a la rutina familiar.
+                    </p>
+                </details>
+
+                <!-- FAQ Item 4 -->
+                <details class="group bg-slate-50 rounded-2xl p-6 [&_summary::-webkit-details-marker]:hidden border border-slate-200">
+                    <summary class="flex items-center justify-between cursor-pointer font-bold text-slate-900 text-sm sm:text-base">
+                        <span>¿Cuál es el valor de la pensión y medios de pago?</span>
+                        <span class="transition duration-300 group-open:rotate-180">
+                            <i class="fa-solid fa-chevron-down text-birman-blue"></i>
+                        </span>
+                    </summary>
+                    <p class="mt-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+                        La inversión mensual es de <strong>S/ 200</strong>. Aceptamos pagos vía Yape, Plin y transferencias bancarias directas (BCP, BBVA, Interbank).
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Direct Contact Callout Banner -->
+    <section class="bg-gradient-to-r from-birman-navy via-birman-blue to-birman-navy text-white py-14 relative overflow-hidden border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
+            <span class="bg-amber-400 text-birman-navy text-xs font-black uppercase px-3.5 py-1 rounded-full">
+                ¡Vacantes Limitadas!
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold font-heading">
+                Asegura el Cupo de tu Hijo Hoy Mismo
+            </h2>
+            <p class="text-slate-300 max-w-xl mx-auto text-sm sm:text-base">
+                Comunícate directamente con nuestros asesores pedagógicos por WhatsApp para iniciar el proceso de matrícula.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
+                <a href="https://wa.me/51977742141?text=Hola!%20Quiero%20matricular%20a%20mi%20hijo%20en%20Birman" 
+                   target="_blank" 
+                   class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold px-8 py-4 rounded-2xl shadow-xl flex items-center justify-center gap-3 transition-transform hover:scale-105 text-base">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>WhatsApp: 977 742 141</span>
+                </a>
+                <a href="https://wa.me/51945128877?text=Hola!%20Quiero%20matricular%20a%20mi%20hijo%20en%20Birman" 
+                   target="_blank" 
+                   class="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white font-extrabold px-8 py-4 rounded-2xl shadow-xl flex items-center justify-center gap-3 transition-transform hover:scale-105 text-base border border-white/25">
+                    <i class="fa-brands fa-whatsapp text-2xl text-emerald-400"></i>
+                    <span>WhatsApp: 945 128 877</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b border-slate-800">
+                
+                <div class="space-y-4 md:col-span-2">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-birman-navy text-white flex items-center justify-center font-black text-xl border border-birman-blue">
+                            B
+                        </div>
+                        <span class="text-2xl font-black text-white font-heading">Academia Birman</span>
+                    </div>
+                    <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+                        Institución especializada en el reforzamiento y nivelación matemática de alto rendimiento para alumnos de 1º a 5º año de educación secundaria.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4 font-heading">Asignaturas Especializadas</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li class="hover:text-white transition-colors">Álgebra</li>
+                        <li class="hover:text-white transition-colors">Geometría</li>
+                        <li class="hover:text-white transition-colors">Trigonometría</li>
+                        <li class="hover:text-white transition-colors">Aritmética</li>
+                        <li class="hover:text-white transition-colors">Razonamiento Matemático (RM)</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm mb-4 font-heading">Atención y Matrículas</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li class="flex items-center gap-2"><i class="fa-brands fa-whatsapp text-emerald-400"></i> +51 977 742 141</li>
+                        <li class="flex items-center gap-2"><i class="fa-brands fa-whatsapp text-emerald-400"></i> +51 945 128 877</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-calendar-days text-birman-gold"></i> Inicio: 10 de Agosto (8 meses)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-laptop text-birman-gold"></i> Clases 100% Virtuales</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Academia Birman. Todos los derechos reservados.</p>
+                <p>Ciclo Escolar 2026 • Formación Matemática para Secundaria</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Menu -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+        
+        <div id="wa-popover" class="hidden bg-white text-slate-800 p-4.5 rounded-2xl shadow-2xl border border-slate-200 w-72 mb-1 transition-all">
+            <div class="flex items-center justify-between pb-2 border-b border-slate-100 mb-2">
+                <span class="font-extrabold text-xs text-birman-navy uppercase tracking-wider">Atención de Matrículas</span>
+                <button onclick="toggleWaPopover()" class="text-slate-400 hover:text-slate-600 text-xs p-1" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-xs text-slate-600 mb-3 font-medium">¡Hola! Selecciona la línea de WhatsApp para solicitar vacantes:</p>
+            <div class="space-y-2">
+                <a href="https://wa.me/51977742141?text=Hola!%20Deseo%20informes%20para%20la%20Academia%20Birman" target="_blank" class="block w-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-3 rounded-xl text-center shadow-sm">
+                    <i class="fa-brands fa-whatsapp"></i> Chat con 977 742 141
+                </a>
+                <a href="https://wa.me/51945128877?text=Hola!%20Deseo%20informes%20para%20la%20Academia%20Birman" target="_blank" class="block w-full bg-birman-navy hover:bg-birman-blue text-white text-xs font-bold py-2.5 px-3 rounded-xl text-center shadow-sm">
+                    <i class="fa-brands fa-whatsapp"></i> Chat con 945 128 877
+                </a>
+            </div>
+        </div>
+
+        <button onclick="toggleWaPopover()" class="pulse-whatsapp bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl transition-transform hover:scale-110 focus:outline-none" aria-label="WhatsApp Contacto">
+            <i class="fa-brands fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Official timetable mapping based directly on the academy schedule flyers
+        const scheduleData = {
+            '1ro': {
+                title: 'Horario Semanal 1º de Secundaria',
+                badge: '1º',
+                days: [
+                    { day: 'Lunes', course: 'Aritmética', icon: 'fa-arrow-up-1-9', color: 'bg-emerald-50 text-emerald-800 border-emerald-200' },
+                    { day: 'Martes', course: 'R.M.', icon: 'fa-brain', color: 'bg-purple-50 text-purple-800 border-purple-200' },
+                    { day: 'Miércoles', course: 'Geometría', icon: 'fa-draw-polygon', color: 'bg-red-50 text-red-800 border-red-200' },
+                    { day: 'Jueves', course: 'Trigonometría', icon: 'fa-compass-drafting', color: 'bg-amber-50 text-amber-800 border-amber-200' },
+                    { day: 'Viernes', course: 'Álgebra', icon: 'fa-square-root-variable', color: 'bg-blue-50 text-blue-800 border-blue-200' }
+                ]
+            },
+            '2do': {
+                title: 'Horario Semanal 2º de Secundaria',
+                badge: '2º',
+                days: [
+                    { day: 'Lunes', course: 'R.M.', icon: 'fa-brain', color: 'bg-purple-50 text-purple-800 border-purple-200' },
+                    { day: 'Martes', course: 'Álgebra', icon: 'fa-square-root-variable', color: 'bg-blue-50 text-blue-800 border-blue-200' },
+                    { day: 'Miércoles', course: 'Aritmética', icon: 'fa-arrow-up-1-9', color: 'bg-emerald-50 text-emerald-800 border-emerald-200' },
+                    { day: 'Jueves', course: 'Geometría', icon: 'fa-draw-polygon', color: 'bg-red-50 text-red-800 border-red-200' },
+                    { day: 'Viernes', course: 'Trigonometría', icon: 'fa-compass-drafting', color: 'bg-amber-50 text-amber-800 border-amber-200' }
+                ]
+            },
+            '3ro': {
+                title: 'Horario Semanal 3º de Secundaria',
+                badge: '3º',
+                days: [
+                    { day: 'Lunes', course: 'Trigonometría', icon: 'fa-compass-drafting', color: 'bg-amber-50 text-amber-800 border-amber-200' },
+                    { day: 'Martes', course: 'Aritmética', icon: 'fa-arrow-up-1-9', color: 'bg-emerald-50 text-emerald-800 border-emerald-200' },
+                    { day: 'Miércoles', course: 'R.M.', icon: 'fa-brain', color: 'bg-purple-50 text-purple-800 border-purple-200' },
+                    { day: 'Jueves', course: 'Álgebra', icon: 'fa-square-root-variable', color: 'bg-blue-50 text-blue-800 border-blue-200' },
+                    { day: 'Viernes', course: 'Geometría', icon: 'fa-draw-polygon', color: 'bg-red-50 text-red-800 border-red-200' }
+                ]
+            },
+            '4to': {
+                title: 'Horario Semanal 4º de Secundaria',
+                badge: '4º',
+                days: [
+                    { day: 'Lunes', course: 'Geometría', icon: 'fa-draw-polygon', color: 'bg-red-50 text-red-800 border-red-200' },
+                    { day: 'Martes', course: 'Trigonometría', icon: 'fa-compass-drafting', color: 'bg-amber-50 text-amber-800 border-amber-200' },
+                    { day: 'Miércoles', course: 'Álgebra', icon: 'fa-square-root-variable', color: 'bg-blue-50 text-blue-800 border-blue-200' },
+                    { day: 'Jueves', course: 'R.M.', icon: 'fa-brain', color: 'bg-purple-50 text-purple-800 border-purple-200' },
+                    { day: 'Viernes', course: 'Aritmética', icon: 'fa-arrow-up-1-9', color: 'bg-emerald-50 text-emerald-800 border-emerald-200' }
+                ]
+            },
+            '5to': {
+                title: 'Horario Semanal 5º de Secundaria',
+                badge: '5º',
+                days: [
+                    { day: 'Lunes', course: 'Álgebra', icon: 'fa-square-root-variable', color: 'bg-blue-50 text-blue-800 border-blue-200' },
+                    { day: 'Martes', course: 'Geometría', icon: 'fa-draw-polygon', color: 'bg-red-50 text-red-800 border-red-200' },
+                    { day: 'Miércoles', course: 'Trigonometría', icon: 'fa-compass-drafting', color: 'bg-amber-50 text-amber-800 border-amber-200' },
+                    { day: 'Jueves', course: 'Aritmética', icon: 'fa-arrow-up-1-9', color: 'bg-emerald-50 text-emerald-800 border-emerald-200' },
+                    { day: 'Viernes', course: 'R.M.', icon: 'fa-brain', color: 'bg-purple-50 text-purple-800 border-purple-200' }
+                ]
+            }
+        };
+
+        function switchGrade(grade) {
+            // Update active tab styling
+            const keys = ['1ro', '2do', '3ro', '4to', '5to'];
+            keys.forEach(k => {
+                const btn = document.getElementById(`tab-${k}`);
+                if (k === grade) {
+                    btn.className = "grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-md bg-birman-navy text-white border border-birman-navy";
+                } else {
+                    btn.className = "grade-tab px-5 py-3 rounded-2xl font-bold text-sm transition-all shadow-sm bg-white text-slate-700 hover:bg-slate-200 border border-slate-200";
+                }
+            });
+
+            // Update title and grade badge
+            const data = scheduleData[grade];
+            document.getElementById('schedule-title').innerText = data.title;
+            document.getElementById('grade-badge').innerText = data.badge;
+
+            // Render daily cards
+            const grid = document.getElementById('schedule-grid');
+            grid.innerHTML = data.days.map(d => `
+                <div class="border rounded-2xl p-4 text-center ${d.color} flex flex-col justify-between items-center min-h-[135px] transition-transform hover:-translate-y-1 shadow-sm">
+                    <span class="text-[11px] font-extrabold uppercase tracking-widest opacity-75">${d.day}</span>
+                    <div class="my-2">
+                        <i class="fa-solid ${d.icon} text-2xl block mb-1"></i>
+                        <span class="font-extrabold text-sm uppercase block font-heading">${d.course}</span>
+                    </div>
+                    <span class="text-[10px] font-bold bg-white/70 px-2.5 py-0.5 rounded-full border border-current">Sesión Diaria</span>
+                </div>
+            `).join('');
+
+            // Update WhatsApp CTA text with selected grade
+            const waBtn = document.getElementById('schedule-whatsapp-btn');
+            waBtn.href = `https://wa.me/51977742141?text=Hola%20Academia%20Birman,%20deseo%20consultar%20vacantes%20para%20el%20horario%20de%20${grade}%20de%20Secundaria`;
+        }
+
+        // Custom Enrollment WhatsApp Generator
+        function sendEnrollment(phone) {
+            const studentName = document.getElementById('student-name').value.trim();
+            const grade = document.getElementById('pricing-grade-select').value;
+            const turno = document.getElementById('pricing-turno-select').value;
+            
+            let message = `Hola Academia Birman, deseo información y matricular a mi hijo en ${grade} para el Ciclo Escolar 2026 en el ${turno}.`;
+            if (studentName) {
+                message = `Hola Academia Birman, mi nombre/nombre del alumno es ${studentName}. Deseo matricularlo en ${grade} para el Ciclo Escolar 2026 en el ${turno}. ¿Cuáles son los pasos a seguir?`;
+            }
+
+            window.open(`https://wa.me/51${phone}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Toggle Floating WhatsApp Menu
+        function toggleWaPopover() {
+            const pop = document.getElementById('wa-popover');
+            pop.classList.toggle('hidden');
+        }
+
+        // Mobile drawer navigation toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.add('hidden');
+        }
+
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Initialize default tab to 4to
+        window.addEventListener('DOMContentLoaded', () => {
+            switchGrade('4to');
+        });
+    </script>
+</body>
+</html>
